@@ -10,10 +10,6 @@ Accountant based in Khaitan, Kuwait (B.Com, CA Inter), working with **QuickBooks
 - 🎯 Interested in open source, including Google Summer of Code
 - 🕒 Available for **part-time remote work on Fridays and Saturdays**
 
-### Projects
-- 🐍 [accounting-automation-python](https://github.com/hussaintechno-afk/accounting-automation-python) — summarize CSV expenses by category and month
-- 🇰🇼 [kuwait-hidden-gems](https://github.com/hussaintechno-afk/kuwait-hidden-gems) — affordable South Asian restaurants near Sharq
-
 ### Connect
 - 🔗 LinkedIn: https://www.linkedin.com/in/hussainfirangi/
 
